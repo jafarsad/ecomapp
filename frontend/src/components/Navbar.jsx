@@ -5,6 +5,7 @@ import { Link, NavLink } from 'react-router-dom'
 
 const Navbar = () => {
     const [visible,setVisible] = useState(false)
+    
   return (
     <div className='flex item-center justify-between py-5 font-medium'>
 
